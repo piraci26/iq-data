@@ -5,7 +5,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -29,14 +29,14 @@
     "struct_major": null
    }
   },
-  "hash": "2e234ad14f71d5fc",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AA": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -62,8 +62,8 @@
     "struct_major": null
    }
   },
-  "hash": "8d9306cf0b5f1596",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "343de714227c399e",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AAL": {
   "fingerprint": {
@@ -172,10 +172,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "sweep_lo"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -197,8 +194,8 @@
     "struct_major": null
    }
   },
-  "hash": "3372ef0de2808de0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ABCB": {
   "fingerprint": {
@@ -373,10 +370,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn",
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -398,8 +392,8 @@
     "struct_major": null
    }
   },
-  "hash": "e4a72ff988da1308",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ACM": {
   "fingerprint": {
@@ -537,11 +531,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -563,8 +559,8 @@
     "struct_major": null
    }
   },
-  "hash": "2d4df64b1fd08387",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "41eed7619bad6471",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ADI": {
   "fingerprint": {
@@ -902,7 +898,7 @@
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -926,8 +922,8 @@
     "struct_major": null
    }
   },
-  "hash": "f74d4e046621f7e2",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "a27eacc0d2a3c4b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AES": {
   "fingerprint": {
@@ -1531,7 +1527,10 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up",
+     "maj_bos_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -1553,8 +1552,8 @@
     "struct_major": null
    }
   },
-  "hash": "5b061c9c60e44f86",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "4e6d289eff72a399",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ALL": {
   "fingerprint": {
@@ -1660,7 +1659,7 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -1685,8 +1684,8 @@
     "struct_major": null
    }
   },
-  "hash": "29a39c2e4a431438",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "c4848d66f3ecdceb",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ALSN": {
   "fingerprint": {
@@ -1696,9 +1695,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -1720,21 +1717,18 @@
     "struct_major": null
    }
   },
-  "hash": "544e2dda9adcc0ef",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8ce1be78323afac0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ALV": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -1756,8 +1750,8 @@
     "struct_major": null
    }
   },
-  "hash": "f564abf634c0ebe5",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "62137056dbd41b26",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AM": {
   "fingerprint": {
@@ -1833,9 +1827,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -1857,8 +1849,8 @@
     "struct_major": null
    }
   },
-  "hash": "acfedf9ef150e394",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "46447ef64f4f5102",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMD": {
   "fingerprint": {
@@ -1868,7 +1860,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -1890,8 +1884,8 @@
     "struct_major": null
    }
   },
-  "hash": "24494b45d634b6df",
-  "updated_at": "2026-11-30T02:04:20+00:00"
+  "hash": "7f9a355a2aa7db21",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AME": {
   "fingerprint": {
@@ -1930,7 +1924,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -1956,8 +1950,8 @@
     "struct_major": null
    }
   },
-  "hash": "545183a97194f516",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a93368c46f457dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMGN": {
   "fingerprint": {
@@ -2029,13 +2023,11 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2057,8 +2049,8 @@
     "struct_major": null
    }
   },
-  "hash": "2c5034381df4d481",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f940b5b0e8c3f4e9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMP": {
   "fingerprint": {
@@ -2066,7 +2058,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -2090,8 +2082,8 @@
     "struct_major": null
    }
   },
-  "hash": "52fb11cb8e17ede7",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "a067114d81c1fae2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMRX": {
   "fingerprint": {
@@ -2167,7 +2159,10 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up",
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2189,14 +2184,14 @@
     "struct_major": null
    }
   },
-  "hash": "7c5669ec19dcd700",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a5d81aa670cfd229",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMTM": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -2222,8 +2217,8 @@
     "struct_major": null
    }
   },
-  "hash": "77ef4245ba12842d",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "f8bd2387dce20b41",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AMZN": {
   "fingerprint": {
@@ -2261,15 +2256,12 @@
  "AN": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2291,8 +2283,8 @@
     "struct_major": null
    }
   },
-  "hash": "eaabac63704386e1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b38a4e9f24c5ddac",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ANET": {
   "fingerprint": {
@@ -2302,7 +2294,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -2324,8 +2318,8 @@
     "struct_major": null
    }
   },
-  "hash": "f058b088dee2ef45",
-  "updated_at": "2026-12-02T22:09:39+00:00"
+  "hash": "56043505535b6bf9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ANF": {
   "fingerprint": {
@@ -2401,9 +2395,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -2425,8 +2417,8 @@
     "struct_major": null
    }
   },
-  "hash": "d9af3f25d4f32b74",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "69e6542f05419bc7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "APA": {
   "fingerprint": {
@@ -2566,7 +2558,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -2590,8 +2582,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "1f4689f6450086d1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "APP": {
   "fingerprint": {
@@ -2634,10 +2626,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -2659,8 +2648,8 @@
     "struct_major": null
    }
   },
-  "hash": "aec64116c2bf1165",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "19a7b85db25fb249",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "APTV": {
   "fingerprint": {
@@ -2670,9 +2659,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2694,8 +2681,8 @@
     "struct_major": null
    }
   },
-  "hash": "3df46944ec670be1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ab145718a2cc0f64",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AR": {
   "fingerprint": {
@@ -2705,9 +2692,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2729,8 +2714,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc9f537dc8dbeba1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a067114d81c1fae2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ARCC": {
   "fingerprint": {
@@ -2738,11 +2723,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -2764,8 +2747,8 @@
     "struct_major": null
    }
   },
-  "hash": "76fa9530d59cdc04",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e598d806eb3646c9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ARE": {
   "fingerprint": {
@@ -2806,7 +2789,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -2830,14 +2813,14 @@
     "struct_major": null
    }
   },
-  "hash": "29b2bb082e8b80d4",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d11a3b80a7bd2297",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ARMK": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -2863,14 +2846,14 @@
     "struct_major": null
    }
   },
-  "hash": "ed32690f69a8ae91",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "41d26a012a5bf0e1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ARW": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -2896,8 +2879,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-04T21:33:11+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ARWR": {
   "fingerprint": {
@@ -2959,7 +2942,7 @@
  "AS": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -2986,8 +2969,8 @@
     "struct_major": null
    }
   },
-  "hash": "f71b60a2e948ea5c",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "5739b1f7cf331f5f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ASML": {
   "fingerprint": {
@@ -3096,7 +3079,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -3118,15 +3103,15 @@
     "struct_major": null
    }
   },
-  "hash": "fc98d5253cc88244",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "30ffefc5e2448923",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ATI": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -3151,8 +3136,8 @@
     "struct_major": null
    }
   },
-  "hash": "a95efa319e355096",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "ed32690f69a8ae91",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ATO": {
   "fingerprint": {
@@ -3195,10 +3180,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -3220,14 +3202,14 @@
     "struct_major": null
    }
   },
-  "hash": "f03f9fa8c224a93e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "69e6542f05419bc7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AU": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -3253,8 +3235,8 @@
     "struct_major": null
    }
   },
-  "hash": "1f3c3ae178712f42",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "b62277e660551fee",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AUB": {
   "fingerprint": {
@@ -3396,7 +3378,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -3418,8 +3402,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-04T21:33:11+00:00"
+  "hash": "1e51207028d95837",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AVTR": {
   "fingerprint": {
@@ -3524,11 +3508,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -3550,8 +3536,8 @@
     "struct_major": null
    }
   },
-  "hash": "a94af5df1f11e4df",
-  "updated_at": "2026-12-04T21:33:11+00:00"
+  "hash": "38625fb180046498",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AXON": {
   "fingerprint": {
@@ -3592,12 +3578,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn",
-     "maj_choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -3619,8 +3602,8 @@
     "struct_major": null
    }
   },
-  "hash": "a1d30171617fed44",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc6a23d747ba82dc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AXS": {
   "fingerprint": {
@@ -3660,7 +3643,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -3685,8 +3668,8 @@
     "struct_major": null
    }
   },
-  "hash": "d9f4d28ce99ee7a6",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "419daaa4f2b97f21",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AXTA": {
   "fingerprint": {
@@ -3727,12 +3710,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -3754,8 +3734,8 @@
     "struct_major": null
    }
   },
-  "hash": "6716c9cb89d4701d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ef337033b3d7283a",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AZN": {
   "fingerprint": {
@@ -3763,9 +3743,11 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": null
    },
    "monthly": {
@@ -3787,8 +3769,8 @@
     "struct_major": null
    }
   },
-  "hash": "cff359d6f96f1863",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0284da213de90123",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "AZO": {
   "fingerprint": {
@@ -3827,7 +3809,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -3853,8 +3835,8 @@
     "struct_major": null
    }
   },
-  "hash": "1f3c3ae178712f42",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "b62277e660551fee",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BA": {
   "fingerprint": {
@@ -3963,10 +3945,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -3988,8 +3967,8 @@
     "struct_major": null
    }
   },
-  "hash": "0f482acc378dc51f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4c163040a5eda8c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BAM": {
   "fingerprint": {
@@ -4225,13 +4204,13 @@
  "BCE": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn"
     ],
     "struct_major": "bear"
    },
@@ -4254,8 +4233,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e726962ee108b28",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "612c58dfc977ec25",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BCH": {
   "fingerprint": {
@@ -4298,9 +4277,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -4322,8 +4299,8 @@
     "struct_major": null
    }
   },
-  "hash": "07b5e2bb6bd7caf6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f9f48ed9e220300d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BDX": {
   "fingerprint": {
@@ -4399,9 +4376,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -4423,8 +4398,8 @@
     "struct_major": null
    }
   },
-  "hash": "8153ba678d68b4e8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ef2f1d8acb4d3a58",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BEPC": {
   "fingerprint": {
@@ -4563,7 +4538,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -4588,8 +4563,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6f671e7edf904d3",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "a94af5df1f11e4df",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BILL": {
   "fingerprint": {
@@ -4730,9 +4705,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn",
+     "choch_dn_plus"
     ],
     "struct_major": "bull"
    },
@@ -4755,8 +4731,8 @@
     "struct_major": null
    }
   },
-  "hash": "d51d97302f69f68c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "3f2bab5245a071cc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BKH": {
   "fingerprint": {
@@ -4828,13 +4804,11 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -4856,13 +4830,13 @@
     "struct_major": null
    }
   },
-  "hash": "527419206809afc2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f9f48ed9e220300d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BLCO": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -4889,8 +4863,8 @@
     "struct_major": null
    }
   },
-  "hash": "91daea2a85e61998",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "f90f2ba532a072e6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BLDR": {
   "fingerprint": {
@@ -4900,9 +4874,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -4924,8 +4896,8 @@
     "struct_major": null
    }
   },
-  "hash": "a2a7ac1bbd57d7b7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BLK": {
   "fingerprint": {
@@ -4999,7 +4971,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -5023,8 +4995,8 @@
     "struct_major": null
    }
   },
-  "hash": "b86c10d77c79e42f",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "a872887a256c8c0c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BMRN": {
   "fingerprint": {
@@ -5199,9 +5171,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -5223,8 +5193,8 @@
     "struct_major": null
    }
   },
-  "hash": "9696cb85d563b6c8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "282350a61b3d5499",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BOKF": {
   "fingerprint": {
@@ -5397,7 +5367,7 @@
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -5421,20 +5391,18 @@
     "struct_major": null
    }
   },
-  "hash": "359ebb61a520b9ae",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "0d37637e896e3275",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BRX": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -5456,8 +5424,8 @@
     "struct_major": null
    }
   },
-  "hash": "bf9587f0574359ab",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BSAC": {
   "fingerprint": {
@@ -5501,7 +5469,7 @@
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [
-     "tl_break_up"
+     "bos_up"
     ],
     "struct_major": "bear"
    },
@@ -5524,8 +5492,8 @@
     "struct_major": null
    }
   },
-  "hash": "f4f3183172648567",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "91b71932331a63c6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BSY": {
   "fingerprint": {
@@ -5599,9 +5567,11 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -5623,8 +5593,8 @@
     "struct_major": null
    }
   },
-  "hash": "51899a13f2c0f9a3",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "095b968ea1538d34",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BTSG": {
   "fingerprint": {
@@ -5766,9 +5736,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -5790,8 +5758,8 @@
     "struct_major": null
    }
   },
-  "hash": "116b3690a80d398c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ae7ce894ffd2bf05",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BWXT": {
   "fingerprint": {
@@ -5832,11 +5800,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -5858,20 +5824,18 @@
     "struct_major": null
    }
   },
-  "hash": "3df46944ec670be1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "1f4689f6450086d1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BXP": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -5893,18 +5857,20 @@
     "struct_major": null
    }
   },
-  "hash": "4646bfcf54ed79f0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8d073df93f25c010",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BYD": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -5926,8 +5892,8 @@
     "struct_major": null
    }
   },
-  "hash": "15e9662de6810f93",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "a723dd9a2e0d9e2b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "BZ": {
   "fingerprint": {
@@ -6032,11 +5998,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -6058,8 +6026,8 @@
     "struct_major": null
    }
   },
-  "hash": "c71cc2e59c82ffe9",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "cd5a1363f7d79a65",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CAG": {
   "fingerprint": {
@@ -6135,9 +6103,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6159,8 +6125,8 @@
     "struct_major": null
    }
   },
-  "hash": "3df46944ec670be1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ab145718a2cc0f64",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CART": {
   "fingerprint": {
@@ -6264,7 +6230,7 @@
  "CAVA": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
@@ -6291,8 +6257,8 @@
     "struct_major": null
    }
   },
-  "hash": "397e5f346159426e",
-  "updated_at": "2026-12-02T21:30:37+00:00"
+  "hash": "6dfa71b719a498c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CB": {
   "fingerprint": {
@@ -6368,7 +6334,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -6390,20 +6358,18 @@
     "struct_major": null
    }
   },
-  "hash": "f74d4e046621f7e2",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "38625fb180046498",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CBRE": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6425,8 +6391,8 @@
     "struct_major": null
    }
   },
-  "hash": "487826565ce6955e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "43664f3485dff869",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CBSH": {
   "fingerprint": {
@@ -6502,7 +6468,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6524,8 +6492,8 @@
     "struct_major": null
    }
   },
-  "hash": "866bb749a5a3f103",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "1345b63b4cc0bb5d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CCJ": {
   "fingerprint": {
@@ -6535,9 +6503,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_up"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6559,13 +6525,13 @@
     "struct_major": null
    }
   },
-  "hash": "71dfd11c98c2a75a",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "fc98d5253cc88244",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CCK": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -6592,8 +6558,8 @@
     "struct_major": null
    }
   },
-  "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CCL": {
   "fingerprint": {
@@ -6603,9 +6569,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6627,8 +6591,8 @@
     "struct_major": null
    }
   },
-  "hash": "a63f6600a055b87b",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "62956a3fabe90779",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CDE": {
   "fingerprint": {
@@ -6702,7 +6666,7 @@
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -6726,8 +6690,8 @@
     "struct_major": null
    }
   },
-  "hash": "8ee905ca90bd2232",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "0dbb25a85a85dff3",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CE": {
   "fingerprint": {
@@ -6737,9 +6701,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6761,8 +6723,8 @@
     "struct_major": null
    }
   },
-  "hash": "f04fc5fc12e61fa1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d6e8e9f12083b078",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CEG": {
   "fingerprint": {
@@ -6836,7 +6798,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -6860,8 +6822,8 @@
     "struct_major": null
    }
   },
-  "hash": "613b57dd5cffab6c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ef2f1d8acb4d3a58",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CFG": {
   "fingerprint": {
@@ -6937,7 +6899,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "maj_bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -6959,8 +6923,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "a053a0c10c35b43e",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CGNX": {
   "fingerprint": {
@@ -7031,7 +6995,7 @@
  "CHD": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -7058,8 +7022,8 @@
     "struct_major": null
    }
   },
-  "hash": "a27eacc0d2a3c4b2",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "4a2e57c0bd6f4a37",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CHDN": {
   "fingerprint": {
@@ -7130,14 +7094,12 @@
  "CHH": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -7159,14 +7121,14 @@
     "struct_major": null
    }
   },
-  "hash": "bf8381bfc3f8524b",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d1621a4b4cb74143",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CHKP": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -7192,8 +7154,8 @@
     "struct_major": null
    }
   },
-  "hash": "5b742c4f2f62b725",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "e6a875dea34c0016",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CHRD": {
   "fingerprint": {
@@ -7232,7 +7194,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -7258,8 +7220,8 @@
     "struct_major": null
    }
   },
-  "hash": "0c8417ba1974d36f",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "f3b4f4dca43f423f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CHT": {
   "fingerprint": {
@@ -7299,7 +7261,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -7324,8 +7286,8 @@
     "struct_major": null
    }
   },
-  "hash": "e72044d271f9c20d",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "94d3b775dffc031a",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CHWY": {
   "fingerprint": {
@@ -7500,10 +7462,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -7525,8 +7484,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6c97b9c3c5b17ad",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CLF": {
   "fingerprint": {
@@ -7602,7 +7561,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -7624,8 +7585,8 @@
     "struct_major": null
    }
   },
-  "hash": "fc98d5253cc88244",
-  "updated_at": "2026-12-02T11:29:30+00:00"
+  "hash": "71dfd11c98c2a75a",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CLX": {
   "fingerprint": {
@@ -7635,9 +7596,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -7659,8 +7618,8 @@
     "struct_major": null
    }
   },
-  "hash": "aa3a51da6a6baa39",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e6a875dea34c0016",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CM": {
   "fingerprint": {
@@ -7765,7 +7724,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -7791,8 +7750,8 @@
     "struct_major": null
    }
   },
-  "hash": "2d4df64b1fd08387",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "2e9f0a6f8fe31574",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CME": {
   "fingerprint": {
@@ -7831,7 +7790,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -7857,8 +7816,8 @@
     "struct_major": null
    }
   },
-  "hash": "7fcfc3b5a049ba85",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "359ebb61a520b9ae",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CMI": {
   "fingerprint": {
@@ -7901,10 +7860,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -7926,8 +7882,8 @@
     "struct_major": null
    }
   },
-  "hash": "6a0fbac7d2299857",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "70ead526af443811",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CNA": {
   "fingerprint": {
@@ -7937,11 +7893,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus",
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -7963,8 +7915,8 @@
     "struct_major": null
    }
   },
-  "hash": "320f66430fbc567d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc6a23d747ba82dc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CNC": {
   "fingerprint": {
@@ -7974,9 +7926,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -7998,8 +7948,8 @@
     "struct_major": null
    }
   },
-  "hash": "8153ba678d68b4e8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ef2f1d8acb4d3a58",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CNH": {
   "fingerprint": {
@@ -8107,8 +8057,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -8130,8 +8082,8 @@
     "struct_major": null
    }
   },
-  "hash": "aca353a71027dc2d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a723dd9a2e0d9e2b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CNQ": {
   "fingerprint": {
@@ -8141,9 +8093,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -8165,8 +8115,8 @@
     "struct_major": null
    }
   },
-  "hash": "39b3b4d95782a8be",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COF": {
   "fingerprint": {
@@ -8242,9 +8192,7 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -8266,8 +8214,8 @@
     "struct_major": null
    }
   },
-  "hash": "62c082017d96da04",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d9f4d28ce99ee7a6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COIN": {
   "fingerprint": {
@@ -8277,9 +8225,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -8301,8 +8247,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6de8fe0df8466a7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "6dfa71b719a498c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COKE": {
   "fingerprint": {
@@ -8378,7 +8324,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -8400,8 +8348,8 @@
     "struct_major": null
    }
   },
-  "hash": "41d26a012a5bf0e1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cfcd6cfe06cc6ada",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COO": {
   "fingerprint": {
@@ -8442,7 +8390,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -8466,14 +8414,14 @@
     "struct_major": null
    }
   },
-  "hash": "01cd4d69e018a178",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "bb64e2d4a2cb7a14",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COR": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -8499,13 +8447,13 @@
     "struct_major": null
    }
   },
-  "hash": "ac00945b012015c4",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "2cbe43ac7194dde6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CORT": {
   "fingerprint": {
    "daily": {
-    "bands": "bear",
+    "bands": "bull",
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
@@ -8532,8 +8480,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-11-27T21:59:47+00:00"
+  "hash": "e2f733945a55394c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "COST": {
   "fingerprint": {
@@ -8576,9 +8524,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -8600,8 +8546,8 @@
     "struct_major": null
    }
   },
-  "hash": "76647ae1b7e44d4c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CPA": {
   "fingerprint": {
@@ -8908,10 +8854,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -8933,8 +8876,8 @@
     "struct_major": null
    }
   },
-  "hash": "6a0fbac7d2299857",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "70ead526af443811",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CRL": {
   "fingerprint": {
@@ -8977,7 +8920,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -8999,8 +8944,8 @@
     "struct_major": null
    }
   },
-  "hash": "17be6eea922f0e84",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "00067c59d0d518fd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CROX": {
   "fingerprint": {
@@ -9074,7 +9019,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -9098,8 +9043,8 @@
     "struct_major": null
    }
   },
-  "hash": "cc6a23d747ba82dc",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "37bd82caefb9e1b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CRWD": {
   "fingerprint": {
@@ -9203,10 +9148,10 @@
  "CSGP": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -9230,8 +9175,8 @@
     "struct_major": null
    }
   },
-  "hash": "fa5e69826cedd4fb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "02d6d478a838cbda",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CSL": {
   "fingerprint": {
@@ -9398,39 +9343,6 @@
   "hash": "29b2bb082e8b80d4",
   "updated_at": "2026-12-16T08:08:28+00:00"
  },
- "CTVA": {
-  "fingerprint": {
-   "daily": {
-    "bands": "bear",
-    "osc": "bull",
-    "osc_hi": true,
-    "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
-    "struct_major": "bear"
-   },
-   "monthly": {
-    "bands": "bear",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   },
-   "weekly": {
-    "bands": "bear",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": true,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   }
-  },
-  "hash": "5831235ee690a43e",
-  "updated_at": "2026-12-14T05:34:22+00:00"
- },
  "CUBE": {
   "fingerprint": {
    "daily": {
@@ -9572,7 +9484,7 @@
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "bos_dn"
     ],
     "struct_major": "bull"
    },
@@ -9595,8 +9507,8 @@
     "struct_major": null
    }
   },
-  "hash": "bb63fc7bdee5e370",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "eae17fbef806dcb0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CVX": {
   "fingerprint": {
@@ -9671,8 +9583,11 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -9694,8 +9609,8 @@
     "struct_major": null
    }
   },
-  "hash": "8f6fe31050a56fdf",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b3ee809cd6c1bf8d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CX": {
   "fingerprint": {
@@ -9705,9 +9620,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -9729,8 +9642,8 @@
     "struct_major": null
    }
   },
-  "hash": "e198418ff465fb7c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "37bd82caefb9e1b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "CYTK": {
   "fingerprint": {
@@ -9967,7 +9880,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -9993,8 +9906,8 @@
     "struct_major": null
    }
   },
-  "hash": "5b061c9c60e44f86",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "afae3c3f84377eb7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DCI": {
   "fingerprint": {
@@ -10032,10 +9945,10 @@
  "DD": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -10059,8 +9972,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6a875dea34c0016",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "75076bc05909c0cf",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DDOG": {
   "fingerprint": {
@@ -10235,9 +10148,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -10259,8 +10170,8 @@
     "struct_major": null
    }
   },
-  "hash": "81f4c4707e89a3d9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8ee905ca90bd2232",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DG": {
   "fingerprint": {
@@ -10431,11 +10342,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -10457,8 +10370,8 @@
     "struct_major": null
    }
   },
-  "hash": "657b209660bd438a",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "81f4c4707e89a3d9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DKNG": {
   "fingerprint": {
@@ -10499,7 +10412,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -10523,8 +10436,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "1f4689f6450086d1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DLB": {
   "fingerprint": {
@@ -10600,7 +10513,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -10622,8 +10537,8 @@
     "struct_major": null
    }
   },
-  "hash": "e2f733945a55394c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "695237971a7dc564",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DOC": {
   "fingerprint": {
@@ -10827,13 +10742,11 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -10855,13 +10768,13 @@
     "struct_major": null
    }
   },
-  "hash": "9b42bf11235fe132",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4fa3603e7b324d45",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DRI": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -10888,15 +10801,15 @@
     "struct_major": null
    }
   },
-  "hash": "a27eacc0d2a3c4b2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a2e57c0bd6f4a37",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DRS": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -10921,8 +10834,8 @@
     "struct_major": null
    }
   },
-  "hash": "19c7849ce09c6820",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b67b099b930a57a3",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DSGX": {
   "fingerprint": {
@@ -10965,9 +10878,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -10989,8 +10900,8 @@
     "struct_major": null
    }
   },
-  "hash": "09fd3c1bc30316a7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "6dc05ca344a0bc99",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DTE": {
   "fingerprint": {
@@ -11029,7 +10940,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -11055,8 +10966,8 @@
     "struct_major": null
    }
   },
-  "hash": "19fb111324bf7552",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4f1a7396ce6982ad",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DUK": {
   "fingerprint": {
@@ -11128,7 +11039,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -11154,8 +11065,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DVN": {
   "fingerprint": {
@@ -11165,9 +11076,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -11189,8 +11098,8 @@
     "struct_major": null
    }
   },
-  "hash": "2506d6dbefa60eeb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "DXCM": {
   "fingerprint": {
@@ -11224,6 +11133,41 @@
   },
   "hash": "1bfb3e6b083b2163",
   "updated_at": "2026-12-04T23:02:57+00:00"
+ },
+ "DY": {
+  "fingerprint": {
+   "daily": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": "bear",
+    "struct_events": [
+     "tl_break_up"
+    ],
+    "struct_major": "bear"
+   },
+   "monthly": {
+    "bands": "bull",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   },
+   "weekly": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": true,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   }
+  },
+  "hash": "c799e9d5508caa3a",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "E": {
   "fingerprint": {
@@ -11624,6 +11568,39 @@
  "EL": {
   "fingerprint": {
    "daily": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": "bull",
+    "struct_events": [],
+    "struct_major": "bull"
+   },
+   "monthly": {
+    "bands": "bull",
+    "osc": "bull",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   },
+   "weekly": {
+    "bands": "bull",
+    "osc": "bull",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   }
+  },
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
+ },
+ "ELAN": {
+  "fingerprint": {
+   "daily": {
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
@@ -11652,45 +11629,12 @@
    }
   },
   "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-11T21:51:35+00:00"
- },
- "ELAN": {
-  "fingerprint": {
-   "daily": {
-    "bands": "bull",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
-    "struct_major": "bull"
-   },
-   "monthly": {
-    "bands": "bull",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   },
-   "weekly": {
-    "bands": "bull",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   }
-  },
-  "hash": "5b061c9c60e44f86",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ELF": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -11717,8 +11661,8 @@
     "struct_major": null
    }
   },
-  "hash": "63ad6c06b32aecbe",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc77c43fdfcb86ba",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ELS": {
   "fingerprint": {
@@ -11759,11 +11703,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -11785,8 +11727,8 @@
     "struct_major": null
    }
   },
-  "hash": "acfedf9ef150e394",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ead0d0ac5a2f8465",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EMA": {
   "fingerprint": {
@@ -12126,9 +12068,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12150,8 +12090,8 @@
     "struct_major": null
    }
   },
-  "hash": "663fd51c22f71d5d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c98b97d6e7d571df",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EPD": {
   "fingerprint": {
@@ -12161,9 +12101,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12185,8 +12123,8 @@
     "struct_major": null
    }
   },
-  "hash": "2c5034381df4d481",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EQH": {
   "fingerprint": {
@@ -12230,7 +12168,7 @@
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [
-     "tl_break_up"
+     "bos_up"
     ],
     "struct_major": "bear"
    },
@@ -12253,8 +12191,8 @@
     "struct_major": null
    }
   },
-  "hash": "7f9a355a2aa7db21",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "fcbd9fc0734a83f8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EQNR": {
   "fingerprint": {
@@ -12297,10 +12235,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn",
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12322,8 +12257,8 @@
     "struct_major": null
    }
   },
-  "hash": "991df55d2f65f4b9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "37bd82caefb9e1b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EQX": {
   "fingerprint": {
@@ -12498,9 +12433,7 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "choch_up"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12522,8 +12455,8 @@
     "struct_major": null
    }
   },
-  "hash": "5dc0e173d6c8b3b1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "49197ffecc8e6628",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ESNT": {
   "fingerprint": {
@@ -12663,7 +12596,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -12687,8 +12620,8 @@
     "struct_major": null
    }
   },
-  "hash": "01cd4d69e018a178",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "bb64e2d4a2cb7a14",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EVR": {
   "fingerprint": {
@@ -12764,9 +12697,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -12788,8 +12719,8 @@
     "struct_major": null
    }
   },
-  "hash": "eac9026cd298b091",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a27eacc0d2a3c4b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EWBC": {
   "fingerprint": {
@@ -12865,7 +12796,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12887,8 +12820,8 @@
     "struct_major": null
    }
   },
-  "hash": "37bd82caefb9e1b2",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "e198418ff465fb7c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EXEL": {
   "fingerprint": {
@@ -12926,14 +12859,12 @@
  "EXLS": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -12955,8 +12886,8 @@
     "struct_major": null
    }
   },
-  "hash": "5282c523a603500e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c4ad4272f80eef11",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EXP": {
   "fingerprint": {
@@ -12966,9 +12897,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -12990,8 +12919,8 @@
     "struct_major": null
    }
   },
-  "hash": "e3f9de5c5a754b14",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "085c164c5549c9ed",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EXPD": {
   "fingerprint": {
@@ -13001,9 +12930,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -13025,20 +12952,18 @@
     "struct_major": null
    }
   },
-  "hash": "cfcd6cfe06cc6ada",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "41d26a012a5bf0e1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EXPE": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -13060,8 +12985,8 @@
     "struct_major": null
    }
   },
-  "hash": "116b3690a80d398c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "EXR": {
   "fingerprint": {
@@ -13203,7 +13128,9 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -13225,8 +13152,8 @@
     "struct_major": null
    }
   },
-  "hash": "5180dc876944c1c2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4d7547b23de32f3f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FBIN": {
   "fingerprint": {
@@ -13234,12 +13161,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -13261,8 +13185,8 @@
     "struct_major": null
    }
   },
-  "hash": "000296462cd1476d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d11a3b80a7bd2297",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FCFS": {
   "fingerprint": {
@@ -13435,7 +13359,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -13459,8 +13383,8 @@
     "struct_major": null
    }
   },
-  "hash": "0e53001bf1ba203c",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "56679b415eb501c5",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FE": {
   "fingerprint": {
@@ -13536,10 +13460,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -13561,8 +13482,8 @@
     "struct_major": null
    }
   },
-  "hash": "7e39d9938f014828",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "146ece7ba3e55abe",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FFIV": {
   "fingerprint": {
@@ -13572,7 +13493,9 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -13594,8 +13517,8 @@
     "struct_major": null
    }
   },
-  "hash": "d9f4d28ce99ee7a6",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "6baafd0455c2eca2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FHN": {
   "fingerprint": {
@@ -13902,7 +13825,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -13924,8 +13849,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-11-19T21:58:56+00:00"
+  "hash": "bf16e8c4854f3582",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FLR": {
   "fingerprint": {
@@ -14162,7 +14087,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -14188,8 +14113,8 @@
     "struct_major": null
    }
   },
-  "hash": "746a4767fe13303e",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "7111ffba57a2c611",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FORM": {
   "fingerprint": {
@@ -14298,7 +14223,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": null
    },
    "monthly": {
@@ -14320,8 +14247,8 @@
     "struct_major": null
    }
   },
-  "hash": "74d404dd94d292ff",
-  "updated_at": "2026-12-01T00:29:40+00:00"
+  "hash": "47ec6bb1a4c73768",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FRHC": {
   "fingerprint": {
@@ -14562,10 +14489,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -14587,8 +14511,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6c97b9c3c5b17ad",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FTI": {
   "fingerprint": {
@@ -14659,12 +14583,16 @@
  "FTS": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus",
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -14686,8 +14614,8 @@
     "struct_major": null
    }
   },
-  "hash": "6e4547d2114bcdbd",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cfcdbff978cb91ac",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "FTV": {
   "fingerprint": {
@@ -14791,14 +14719,12 @@
  "G": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -14820,8 +14746,8 @@
     "struct_major": null
    }
   },
-  "hash": "b33e2a9ef37390f9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "40c22256587aa316",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GAP": {
   "fingerprint": {
@@ -14864,9 +14790,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -14888,8 +14812,8 @@
     "struct_major": null
    }
   },
-  "hash": "80fe54dee8de2bed",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0fc5271984ab6efa",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GBCI": {
   "fingerprint": {
@@ -14994,11 +14918,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -15020,8 +14946,8 @@
     "struct_major": null
    }
   },
-  "hash": "022fe5641e75e876",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "4a77387a044d19e4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GEHC": {
   "fingerprint": {
@@ -15130,9 +15056,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15154,8 +15078,8 @@
     "struct_major": null
    }
   },
-  "hash": "86ad79ae9c2ac052",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d11a3b80a7bd2297",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GFS": {
   "fingerprint": {
@@ -15226,14 +15150,12 @@
  "GGG": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
-    "osc": "bull",
+    "bands": "bear",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15255,8 +15177,8 @@
     "struct_major": null
    }
   },
-  "hash": "a50662c26a186ca1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ab145718a2cc0f64",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GH": {
   "fingerprint": {
@@ -15265,8 +15187,12 @@
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
+    "struct": "bull",
+    "struct_events": [
+     "choch_up",
+     "choch_up_plus",
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -15288,8 +15214,8 @@
     "struct_major": null
    }
   },
-  "hash": "4b87f09a17e0981c",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "c21b8389949786b3",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GIB": {
   "fingerprint": {
@@ -15332,9 +15258,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15356,8 +15280,8 @@
     "struct_major": null
    }
   },
-  "hash": "588398cbd9e18a66",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0752dc1b0709a721",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GILD": {
   "fingerprint": {
@@ -15398,11 +15322,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15424,8 +15346,8 @@
     "struct_major": null
    }
   },
-  "hash": "afcbc8cf7570af86",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GKOS": {
   "fingerprint": {
@@ -15600,9 +15522,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -15624,8 +15544,8 @@
     "struct_major": null
    }
   },
-  "hash": "69d2c69e617616a3",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a93368c46f457dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GMAB": {
   "fingerprint": {
@@ -15698,7 +15618,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -15723,8 +15643,8 @@
     "struct_major": null
    }
   },
-  "hash": "b67b099b930a57a3",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "19c7849ce09c6820",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GNRC": {
   "fingerprint": {
@@ -15767,9 +15687,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15791,20 +15709,18 @@
     "struct_major": null
    }
   },
-  "hash": "2c5034381df4d481",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GOOGL": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15826,8 +15742,8 @@
     "struct_major": null
    }
   },
-  "hash": "694050268f421bf8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GPC": {
   "fingerprint": {
@@ -15837,9 +15753,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15861,8 +15775,8 @@
     "struct_major": null
    }
   },
-  "hash": "6cc1f246da7c93ba",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "46447ef64f4f5102",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GPN": {
   "fingerprint": {
@@ -15870,11 +15784,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -15896,8 +15808,8 @@
     "struct_major": null
    }
   },
-  "hash": "7c726db08839e94f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "fb4146e5a038d52c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GRAB": {
   "fingerprint": {
@@ -15906,8 +15818,12 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "sweep_lo",
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -15929,8 +15845,8 @@
     "struct_major": null
    }
   },
-  "hash": "5f86ebf682646fe6",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "f2c48a349c334aa2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GRMN": {
   "fingerprint": {
@@ -16166,14 +16082,12 @@
  "GWW": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16195,8 +16109,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "2e234ad14f71d5fc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "GXO": {
   "fingerprint": {
@@ -16206,9 +16120,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16230,20 +16142,18 @@
     "struct_major": null
    }
   },
-  "hash": "38625fb180046498",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f74d4e046621f7e2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "H": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16265,8 +16175,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HAFN": {
   "fingerprint": {
@@ -16506,8 +16416,11 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16529,8 +16442,8 @@
     "struct_major": null
    }
   },
-  "hash": "1c8a4785cb8863fd",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "aec64116c2bf1165",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HDB": {
   "fingerprint": {
@@ -16540,9 +16453,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "bos_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16564,18 +16475,20 @@
     "struct_major": null
    }
   },
-  "hash": "b6f51cd3e4a7e7cb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e6a875dea34c0016",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HEI": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16597,8 +16510,8 @@
     "struct_major": null
    }
   },
-  "hash": "5013be761385fc5f",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "544e2dda9adcc0ef",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HIG": {
   "fingerprint": {
@@ -16636,7 +16549,7 @@
  "HII": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -16663,8 +16576,8 @@
     "struct_major": null
    }
   },
-  "hash": "782705f5b3d31624",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b38a4e9f24c5ddac",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HL": {
   "fingerprint": {
@@ -16740,9 +16653,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -16764,8 +16675,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HMC": {
   "fingerprint": {
@@ -16874,9 +16785,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -16898,13 +16807,13 @@
     "struct_major": null
    }
   },
-  "hash": "8151e24b19bc955c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d61c69b187550dc4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HON": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -16931,8 +16840,8 @@
     "struct_major": null
    }
   },
-  "hash": "2e9f0a6f8fe31574",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5f86ebf682646fe6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HOOD": {
   "fingerprint": {
@@ -17008,9 +16917,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17032,8 +16939,8 @@
     "struct_major": null
    }
   },
-  "hash": "f158b1ae617f32cf",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "1bfb3e6b083b2163",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HQY": {
   "fingerprint": {
@@ -17142,9 +17049,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -17166,8 +17071,8 @@
     "struct_major": null
    }
   },
-  "hash": "2506d6dbefa60eeb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HSIC": {
   "fingerprint": {
@@ -17210,9 +17115,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17234,8 +17137,8 @@
     "struct_major": null
    }
   },
-  "hash": "1aa6421b0c3db4d6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4c163040a5eda8c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HSY": {
   "fingerprint": {
@@ -17244,9 +17147,9 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn"
     ],
     "struct_major": "bear"
    },
@@ -17269,8 +17172,8 @@
     "struct_major": null
    }
   },
-  "hash": "41eed7619bad6471",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "9b5dc226d320eba6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HUBB": {
   "fingerprint": {
@@ -17346,7 +17249,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17368,8 +17273,8 @@
     "struct_major": null
    }
   },
-  "hash": "95f54f8ca1a6e282",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ac820637fdd4e340",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "HUT": {
   "fingerprint": {
@@ -17508,12 +17413,10 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17535,8 +17438,8 @@
     "struct_major": null
    }
   },
-  "hash": "93098cb733cb8646",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ae7ce894ffd2bf05",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IBM": {
   "fingerprint": {
@@ -17607,14 +17510,12 @@
  "IBP": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -17636,8 +17537,8 @@
     "struct_major": null
    }
   },
-  "hash": "038af68220f80542",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "9a5ca2b79b5b5274",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IBRX": {
   "fingerprint": {
@@ -17680,9 +17581,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17704,15 +17603,15 @@
     "struct_major": null
    }
   },
-  "hash": "5282c523a603500e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d2b7f7d000564f00",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ICL": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -17737,8 +17636,8 @@
     "struct_major": null
    }
   },
-  "hash": "5831235ee690a43e",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "0752dc1b0709a721",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ICLR": {
   "fingerprint": {
@@ -17946,7 +17845,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -17968,8 +17869,8 @@
     "struct_major": null
    }
   },
-  "hash": "1bfb3e6b083b2163",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f158b1ae617f32cf",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IFS": {
   "fingerprint": {
@@ -17979,9 +17880,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -18003,8 +17902,8 @@
     "struct_major": null
    }
   },
-  "hash": "eae17fbef806dcb0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ILMN": {
   "fingerprint": {
@@ -18014,7 +17913,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -18036,8 +17937,8 @@
     "struct_major": null
    }
   },
-  "hash": "fe768f1ead506ea0",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "d37cb4b364106716",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IMO": {
   "fingerprint": {
@@ -18047,10 +17948,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn",
-     "maj_choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -18072,8 +17970,8 @@
     "struct_major": null
    }
   },
-  "hash": "f981e320f7e681c9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IMVT": {
   "fingerprint": {
@@ -18180,7 +18078,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -18204,8 +18102,8 @@
     "struct_major": null
    }
   },
-  "hash": "c284e8656453be7f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "835b820b6c917e93",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "INGR": {
   "fingerprint": {
@@ -18244,7 +18142,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -18270,8 +18168,8 @@
     "struct_major": null
    }
   },
-  "hash": "5013be761385fc5f",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "8ce1be78323afac0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "INSW": {
   "fingerprint": {
@@ -18376,7 +18274,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -18402,8 +18300,8 @@
     "struct_major": null
    }
   },
-  "hash": "397e5f346159426e",
-  "updated_at": "2026-11-25T21:59:38+00:00"
+  "hash": "d523c7c0538bd8dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IONQ": {
   "fingerprint": {
@@ -18512,7 +18410,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -18534,20 +18434,18 @@
     "struct_major": null
    }
   },
-  "hash": "6dc05ca344a0bc99",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "09fd3c1bc30316a7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IR": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -18569,19 +18467,52 @@
     "struct_major": null
    }
   },
-  "hash": "618d7898cadc758c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ecd501dcfad96d24",
+  "updated_at": "2026-12-16T21:33:00+00:00"
+ },
+ "IREN": {
+  "fingerprint": {
+   "daily": {
+    "bands": "bear",
+    "osc": "bull",
+    "osc_hi": true,
+    "osc_lo": false,
+    "struct": "bear",
+    "struct_events": [],
+    "struct_major": "bear"
+   },
+   "monthly": {
+    "bands": "bull",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   },
+   "weekly": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": true,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   }
+  },
+  "hash": "3cb2b55f1ee268d3",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IRM": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bear",
+    "struct": "bull",
     "struct_events": [
-     "tl_break_up"
+     "choch_up"
     ],
     "struct_major": "bull"
    },
@@ -18604,8 +18535,8 @@
     "struct_major": null
    }
   },
-  "hash": "37a4af51799a62f1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "07f546b22c914aaa",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ISRG": {
   "fingerprint": {
@@ -18712,7 +18643,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -18736,8 +18667,8 @@
     "struct_major": null
    }
   },
-  "hash": "4c163040a5eda8c8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "IVZ": {
   "fingerprint": {
@@ -18747,9 +18678,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -18771,8 +18700,8 @@
     "struct_major": null
    }
   },
-  "hash": "78a0cd91b9e2d6ad",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "6608e8934bc4fa38",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "J": {
   "fingerprint": {
@@ -18780,7 +18709,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -18804,8 +18733,8 @@
     "struct_major": null
    }
   },
-  "hash": "cc77c43fdfcb86ba",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "fb4146e5a038d52c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JAN": {
   "fingerprint": {
@@ -18911,10 +18840,13 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
+    "struct": "bull",
+    "struct_events": [
+     "choch_up",
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -18936,8 +18868,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "13a5b721e89a794c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JBS": {
   "fingerprint": {
@@ -18947,9 +18879,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "choch_up"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -18971,8 +18901,8 @@
     "struct_major": null
    }
   },
-  "hash": "dbdb5c6b8bec5558",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "3c6d013460e36806",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JBTM": {
   "fingerprint": {
@@ -19048,7 +18978,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -19070,8 +19002,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "cf3abdb36184b005",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JHX": {
   "fingerprint": {
@@ -19079,7 +19011,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -19103,8 +19035,8 @@
     "struct_major": null
    }
   },
-  "hash": "1bfb3e6b083b2163",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "5921c5e21c8b9e88",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JKHY": {
   "fingerprint": {
@@ -19211,7 +19143,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -19235,8 +19167,8 @@
     "struct_major": null
    }
   },
-  "hash": "16a60d5488bc9c94",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "01d645f1e14fc897",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "JXN": {
   "fingerprint": {
@@ -19279,9 +19211,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -19303,8 +19233,8 @@
     "struct_major": null
    }
   },
-  "hash": "eae17fbef806dcb0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KDP": {
   "fingerprint": {
@@ -19445,8 +19375,12 @@
     "osc": "bull",
     "osc_hi": true,
     "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
+    "struct": "bull",
+    "struct_events": [
+     "choch_up",
+     "choch_up_plus",
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -19468,8 +19402,8 @@
     "struct_major": null
    }
   },
-  "hash": "43736223007e7747",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a3a25a2f39a3bce8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KGC": {
   "fingerprint": {
@@ -19576,7 +19510,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -19600,8 +19534,8 @@
     "struct_major": null
    }
   },
-  "hash": "085c164c5549c9ed",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KLAC": {
   "fingerprint": {
@@ -19743,10 +19677,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -19768,8 +19699,8 @@
     "struct_major": null
    }
   },
-  "hash": "5d0b5df3176a23f1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "adc5411d61a5adef",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KNSA": {
   "fingerprint": {
@@ -19810,7 +19741,7 @@
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -19834,8 +19765,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6a875dea34c0016",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "05941f71cab3d102",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KNX": {
   "fingerprint": {
@@ -19906,7 +19837,7 @@
  "KR": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -19933,8 +19864,8 @@
     "struct_major": null
    }
   },
-  "hash": "104d6565e12e4677",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "01417729513545d4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "KRYS": {
   "fingerprint": {
@@ -20373,9 +20304,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -20397,8 +20326,8 @@
     "struct_major": null
    }
   },
-  "hash": "a2a7ac1bbd57d7b7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LEVI": {
   "fingerprint": {
@@ -20474,9 +20403,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -20498,8 +20425,8 @@
     "struct_major": null
    }
   },
-  "hash": "69046c7dc25cf855",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "6608e8934bc4fa38",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LH": {
   "fingerprint": {
@@ -20537,7 +20464,7 @@
  "LHX": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -20564,8 +20491,8 @@
     "struct_major": null
    }
   },
-  "hash": "782705f5b3d31624",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "b38a4e9f24c5ddac",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LII": {
   "fingerprint": {
@@ -20608,9 +20535,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -20632,8 +20557,8 @@
     "struct_major": null
    }
   },
-  "hash": "05db11274de51381",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4b6a112993dbed00",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LINE": {
   "fingerprint": {
@@ -20676,7 +20601,9 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -20698,8 +20625,8 @@
     "struct_major": null
    }
   },
-  "hash": "897e75911e530684",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "e5737e37a2e443bc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LLY": {
   "fingerprint": {
@@ -20708,9 +20635,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn",
+     "choch_dn_plus"
     ],
     "struct_major": "bull"
    },
@@ -20733,8 +20661,8 @@
     "struct_major": null
    }
   },
-  "hash": "2e4cf0715b4045c6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e6c97b9c3c5b17ad",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LLYVA": {
   "fingerprint": {
@@ -20805,7 +20733,7 @@
  "LMT": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -20832,8 +20760,8 @@
     "struct_major": null
    }
   },
-  "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LNC": {
   "fingerprint": {
@@ -20876,9 +20804,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -20900,8 +20826,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "afae3c3f84377eb7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LNT": {
   "fingerprint": {
@@ -21010,9 +20936,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -21034,16 +20958,16 @@
     "struct_major": null
    }
   },
-  "hash": "d5be985c930f8970",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc6a23d747ba82dc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LOW": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bear"
@@ -21067,8 +20991,8 @@
     "struct_major": null
    }
   },
-  "hash": "4fa3603e7b324d45",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "40c22256587aa316",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LPLA": {
   "fingerprint": {
@@ -21111,9 +21035,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -21135,8 +21057,8 @@
     "struct_major": null
    }
   },
-  "hash": "54279b8f85b28c1d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "78ca16d16fe53efd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LRCX": {
   "fingerprint": {
@@ -21146,9 +21068,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -21170,8 +21090,8 @@
     "struct_major": null
    }
   },
-  "hash": "694050268f421bf8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f940b5b0e8c3f4e9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LSCC": {
   "fingerprint": {
@@ -21181,9 +21101,7 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "bos_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21205,8 +21123,8 @@
     "struct_major": null
    }
   },
-  "hash": "e4d1b9640c7ba912",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a95efa319e355096",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LSTR": {
   "fingerprint": {
@@ -21249,9 +21167,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21273,8 +21189,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LULU": {
   "fingerprint": {
@@ -21350,7 +21266,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -21372,8 +21290,8 @@
     "struct_major": null
    }
   },
-  "hash": "085c164c5549c9ed",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "e3f9de5c5a754b14",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LW": {
   "fingerprint": {
@@ -21383,9 +21301,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21407,8 +21323,8 @@
     "struct_major": null
    }
   },
-  "hash": "c8948a4190f15600",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0cea64d9550208c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LYB": {
   "fingerprint": {
@@ -21451,9 +21367,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -21475,15 +21389,15 @@
     "struct_major": null
    }
   },
-  "hash": "dbb967bedba27c97",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "580ef0fb2a3321c4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "LYV": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -21508,20 +21422,18 @@
     "struct_major": null
    }
   },
-  "hash": "93cd043305032a08",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "5b061c9c60e44f86",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MA": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21543,8 +21455,8 @@
     "struct_major": null
    }
   },
-  "hash": "eac9026cd298b091",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a2e57c0bd6f4a37",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MAA": {
   "fingerprint": {
@@ -21705,15 +21617,12 @@
  "MANE": {
   "fingerprint": {
    "daily": {
-    "bands": "bear",
-    "osc": "bear",
+    "bands": "bull",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "choch_up",
-     "tl_break_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21735,8 +21644,8 @@
     "struct_major": null
    }
   },
-  "hash": "5b9954533b8cd912",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "9a28417ebf0cbd71",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MANH": {
   "fingerprint": {
@@ -21779,9 +21688,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21803,8 +21710,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MAS": {
   "fingerprint": {
@@ -21847,9 +21754,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21871,8 +21776,8 @@
     "struct_major": null
    }
   },
-  "hash": "fdf99da6885b73aa",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e5012a787002a68b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MCD": {
   "fingerprint": {
@@ -21943,12 +21848,15 @@
  "MCK": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -21970,8 +21878,8 @@
     "struct_major": null
    }
   },
-  "hash": "a27eacc0d2a3c4b2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "eb09711eb0e3654d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MCO": {
   "fingerprint": {
@@ -22080,7 +21988,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -22102,8 +22012,8 @@
     "struct_major": null
    }
   },
-  "hash": "54d178f1c7e266f7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8a031403862b9f4b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MDLZ": {
   "fingerprint": {
@@ -22373,11 +22283,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -22399,8 +22311,8 @@
     "struct_major": null
    }
   },
-  "hash": "2e0f2f346ded93a8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0c45e645c6dde575",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MGM": {
   "fingerprint": {
@@ -22410,7 +22322,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -22432,8 +22346,8 @@
     "struct_major": null
    }
   },
-  "hash": "d523c7c0538bd8dd",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "d7fc464f1c9702db",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MGY": {
   "fingerprint": {
@@ -22441,7 +22355,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -22465,8 +22379,8 @@
     "struct_major": null
    }
   },
-  "hash": "f9f48ed9e220300d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d61c69b187550dc4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MHK": {
   "fingerprint": {
@@ -22537,7 +22451,7 @@
  "MIDD": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -22564,8 +22478,8 @@
     "struct_major": null
    }
   },
-  "hash": "06d7582c79f544a6",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MIRM": {
   "fingerprint": {
@@ -22575,9 +22489,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "bos_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -22599,20 +22511,18 @@
     "struct_major": null
    }
   },
-  "hash": "3cfbbcfc03d34ef1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5b061c9c60e44f86",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MKC": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -22634,8 +22544,8 @@
     "struct_major": null
    }
   },
-  "hash": "3bbd1f6824534445",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "3bfb0537d021d804",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MKL": {
   "fingerprint": {
@@ -22777,7 +22687,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -22799,8 +22711,8 @@
     "struct_major": null
    }
   },
-  "hash": "78cb66de8ec7e462",
-  "updated_at": "2026-11-27T21:59:47+00:00"
+  "hash": "3bbd1f6824534445",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MMM": {
   "fingerprint": {
@@ -22808,7 +22720,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bull"
@@ -22832,41 +22744,8 @@
     "struct_major": null
    }
   },
-  "hash": "18b8bdfc74aee5b7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
- },
- "MMSI": {
-  "fingerprint": {
-   "daily": {
-    "bands": "bear",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
-    "struct_major": "bull"
-   },
-   "monthly": {
-    "bands": "bear",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   },
-   "weekly": {
-    "bands": "bull",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   }
-  },
-  "hash": "e300ab14c4e41488",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "2e234ad14f71d5fc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MNST": {
   "fingerprint": {
@@ -22904,7 +22783,7 @@
  "MO": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -22931,8 +22810,8 @@
     "struct_major": null
    }
   },
-  "hash": "5fd0b8a85ada024a",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "4c163040a5eda8c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MOD": {
   "fingerprint": {
@@ -22970,7 +22849,7 @@
  "MOH": {
   "fingerprint": {
    "daily": {
-    "bands": "bear",
+    "bands": "bull",
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
@@ -22997,8 +22876,8 @@
     "struct_major": null
    }
   },
-  "hash": "a075103780f01354",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "fd1fd893f13e6637",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MORN": {
   "fingerprint": {
@@ -23070,11 +22949,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -23096,8 +22977,8 @@
     "struct_major": null
    }
   },
-  "hash": "19fb111324bf7552",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "445620fe05570100",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MPC": {
   "fingerprint": {
@@ -23107,9 +22988,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -23131,8 +23010,8 @@
     "struct_major": null
    }
   },
-  "hash": "39b3b4d95782a8be",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MPWR": {
   "fingerprint": {
@@ -23172,7 +23051,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -23197,8 +23076,8 @@
     "struct_major": null
    }
   },
-  "hash": "49197ffecc8e6628",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "2ff3882af0ec6c61",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MRK": {
   "fingerprint": {
@@ -23236,7 +23115,7 @@
  "MRNA": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -23263,8 +23142,8 @@
     "struct_major": null
    }
   },
-  "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MRSH": {
   "fingerprint": {
@@ -23304,7 +23183,7 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -23329,8 +23208,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-02T11:29:30+00:00"
+  "hash": "897e75911e530684",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MS": {
   "fingerprint": {
@@ -23602,7 +23481,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -23628,8 +23507,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MTB": {
   "fingerprint": {
@@ -23705,10 +23584,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -23730,8 +23606,8 @@
     "struct_major": null
    }
   },
-  "hash": "e6c97b9c3c5b17ad",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MTDR": {
   "fingerprint": {
@@ -23739,7 +23615,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -23763,8 +23639,8 @@
     "struct_major": null
    }
   },
-  "hash": "b62277e660551fee",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a578560f979241a7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MTG": {
   "fingerprint": {
@@ -23807,9 +23683,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -23831,8 +23705,8 @@
     "struct_major": null
    }
   },
-  "hash": "0711c1506fd13cdb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f940b5b0e8c3f4e9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MTZ": {
   "fingerprint": {
@@ -23875,9 +23749,7 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -23899,8 +23771,8 @@
     "struct_major": null
    }
   },
-  "hash": "9491ff2c09825f0e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "897e75911e530684",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "MUFG": {
   "fingerprint": {
@@ -24039,10 +23911,12 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -24064,8 +23938,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e5737e37a2e443bc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NBIX": {
   "fingerprint": {
@@ -24075,7 +23949,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -24097,8 +23973,8 @@
     "struct_major": null
    }
   },
-  "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "dc26e974db6b6b78",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NCLH": {
   "fingerprint": {
@@ -24405,9 +24281,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -24429,8 +24303,8 @@
     "struct_major": null
    }
   },
-  "hash": "bd41df683ee3cd0c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "6dfa71b719a498c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NI": {
   "fingerprint": {
@@ -24601,11 +24475,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -24627,8 +24503,8 @@
     "struct_major": null
    }
   },
-  "hash": "92a7d13294cc68a1",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "cc7c966ccd5a8f19",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NOV": {
   "fingerprint": {
@@ -24734,7 +24610,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -24759,8 +24635,8 @@
     "struct_major": null
    }
   },
-  "hash": "1a3b7ad5c54af694",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "ecd9914df2ed7845",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NSC": {
   "fingerprint": {
@@ -24769,8 +24645,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -24792,8 +24670,8 @@
     "struct_major": null
    }
   },
-  "hash": "4a93368c46f457dd",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "76647ae1b7e44d4c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NTAP": {
   "fingerprint": {
@@ -24832,7 +24710,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -24858,8 +24736,8 @@
     "struct_major": null
    }
   },
-  "hash": "f9f48ed9e220300d",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "fc98d5253cc88244",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NTR": {
   "fingerprint": {
@@ -24869,41 +24747,8 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
-    "struct_major": "bull"
-   },
-   "monthly": {
-    "bands": "bull",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   },
-   "weekly": {
-    "bands": "bear",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": true,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   }
-  },
-  "hash": "b86c10d77c79e42f",
-  "updated_at": "2026-12-14T05:34:22+00:00"
- },
- "NTRA": {
-  "fingerprint": {
-   "daily": {
-    "bands": "bear",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": "bear",
     "struct_events": [
-     "tl_break_up"
+     "bos_dn"
     ],
     "struct_major": "bull"
    },
@@ -24917,6 +24762,39 @@
     "struct_major": null
    },
    "weekly": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": true,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   }
+  },
+  "hash": "eae17fbef806dcb0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
+ },
+ "NTRA": {
+  "fingerprint": {
+   "daily": {
+    "bands": "bear",
+    "osc": "bull",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": "bear",
+    "struct_events": [],
+    "struct_major": "bull"
+   },
+   "monthly": {
+    "bands": "bull",
+    "osc": "bull",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   },
+   "weekly": {
     "bands": "bull",
     "osc": "bear",
     "osc_hi": false,
@@ -24926,8 +24804,8 @@
     "struct_major": null
    }
   },
-  "hash": "9554cc210e792cce",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e5012a787002a68b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NTSK": {
   "fingerprint": {
@@ -25133,7 +25011,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -25157,8 +25035,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "1f4689f6450086d1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NVS": {
   "fingerprint": {
@@ -25168,7 +25046,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -25190,18 +25070,20 @@
     "struct_major": null
    }
   },
-  "hash": "4c163040a5eda8c8",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "1aa6421b0c3db4d6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NVT": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -25223,8 +25105,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e5737e37a2e443bc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NWE": {
   "fingerprint": {
@@ -25300,9 +25182,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -25324,8 +25204,8 @@
     "struct_major": null
    }
   },
-  "hash": "3dfede8d7ed7127e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e2172d857beeaf60",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "NXPI": {
   "fingerprint": {
@@ -25566,9 +25446,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -25590,8 +25468,8 @@
     "struct_major": null
    }
   },
-  "hash": "6b179be4729ed027",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0e53001bf1ba203c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OGC": {
   "fingerprint": {
@@ -25691,9 +25569,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "sweep_hi"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -25715,14 +25591,14 @@
     "struct_major": null
    }
   },
-  "hash": "eaed076015a7a295",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "af30141854441dcb",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OKE": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -25748,8 +25624,8 @@
     "struct_major": null
    }
   },
-  "hash": "545183a97194f516",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a93368c46f457dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OKTA": {
   "fingerprint": {
@@ -25856,7 +25732,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -25880,8 +25756,8 @@
     "struct_major": null
    }
   },
-  "hash": "16a60d5488bc9c94",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "01d645f1e14fc897",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ON": {
   "fingerprint": {
@@ -25924,9 +25800,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -25948,8 +25822,8 @@
     "struct_major": null
    }
   },
-  "hash": "01118a85cdab7657",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cd103fea98f446c0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ONON": {
   "fingerprint": {
@@ -26087,7 +25961,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -26113,8 +25987,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab145718a2cc0f64",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "6dfa71b719a498c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ORI": {
   "fingerprint": {
@@ -26124,7 +25998,9 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "maj_bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -26146,8 +26022,8 @@
     "struct_major": null
    }
   },
-  "hash": "cc6a23d747ba82dc",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ae1d517fe0734d10",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ORLY": {
   "fingerprint": {
@@ -26157,9 +26033,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -26181,8 +26055,8 @@
     "struct_major": null
    }
   },
-  "hash": "c14ce93a1d3af021",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c4ad4272f80eef11",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OSCR": {
   "fingerprint": {
@@ -26225,10 +26099,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -26250,8 +26121,8 @@
     "struct_major": null
    }
   },
-  "hash": "cc103589ea2bb593",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0e53001bf1ba203c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OTEX": {
   "fingerprint": {
@@ -26326,9 +26197,9 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn"
     ],
     "struct_major": "bull"
    },
@@ -26351,8 +26222,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "482f0092c8683a2f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OVV": {
   "fingerprint": {
@@ -26360,7 +26231,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -26384,8 +26255,8 @@
     "struct_major": null
    }
   },
-  "hash": "613b57dd5cffab6c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ef2f1d8acb4d3a58",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "OWL": {
   "fingerprint": {
@@ -26494,7 +26365,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "bos_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -26516,8 +26389,8 @@
     "struct_major": null
    }
   },
-  "hash": "545183a97194f516",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "a10bd7f6851dafa8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PAAS": {
   "fingerprint": {
@@ -26621,7 +26494,7 @@
  "PAG": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -26648,8 +26521,8 @@
     "struct_major": null
    }
   },
-  "hash": "41d26a012a5bf0e1",
-  "updated_at": "2026-11-19T21:58:56+00:00"
+  "hash": "4a93368c46f457dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PANW": {
   "fingerprint": {
@@ -26843,7 +26716,7 @@
  "PBA": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -26870,8 +26743,8 @@
     "struct_major": null
    }
   },
-  "hash": "41d26a012a5bf0e1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4a93368c46f457dd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PBF": {
   "fingerprint": {
@@ -26942,8 +26815,8 @@
  "PCAR": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
-    "osc": "bull",
+    "bands": "bear",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -26969,8 +26842,8 @@
     "struct_major": null
    }
   },
-  "hash": "0c8417ba1974d36f",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "43664f3485dff869",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PCG": {
   "fingerprint": {
@@ -27041,10 +26914,10 @@
  "PCTY": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bear"
@@ -27068,8 +26941,8 @@
     "struct_major": null
    }
   },
-  "hash": "5fb91d290d9a7298",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "4891970d2aa5c153",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PCVX": {
   "fingerprint": {
@@ -27244,9 +27117,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -27268,8 +27139,8 @@
     "struct_major": null
    }
   },
-  "hash": "1aa6421b0c3db4d6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4c163040a5eda8c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PFG": {
   "fingerprint": {
@@ -27406,8 +27277,8 @@
  "PH": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
-    "osc": "bull",
+    "bands": "bear",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -27433,8 +27304,8 @@
     "struct_major": null
    }
   },
-  "hash": "6a1d55bf11868462",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "343de714227c399e",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PHG": {
   "fingerprint": {
@@ -27475,7 +27346,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bear"
@@ -27499,8 +27370,8 @@
     "struct_major": null
    }
   },
-  "hash": "b38a4e9f24c5ddac",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "70ead526af443811",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PI": {
   "fingerprint": {
@@ -27510,7 +27381,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -27532,8 +27405,8 @@
     "struct_major": null
    }
   },
-  "hash": "fdd2fb80c03cc19a",
-  "updated_at": "2026-12-09T04:30:06+00:00"
+  "hash": "f5de39c90d8afab9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PINS": {
   "fingerprint": {
@@ -27576,9 +27449,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -27600,8 +27471,8 @@
     "struct_major": null
    }
   },
-  "hash": "39b3b4d95782a8be",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PLD": {
   "fingerprint": {
@@ -27710,7 +27581,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -27732,8 +27605,8 @@
     "struct_major": null
    }
   },
-  "hash": "01cd4d69e018a178",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "39b3b4d95782a8be",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PNC": {
   "fingerprint": {
@@ -27809,9 +27682,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -27833,8 +27704,8 @@
     "struct_major": null
    }
   },
-  "hash": "54279b8f85b28c1d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "78ca16d16fe53efd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PNW": {
   "fingerprint": {
@@ -27873,7 +27744,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -27899,8 +27770,8 @@
     "struct_major": null
    }
   },
-  "hash": "a297482cf192218a",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "b342d96c1be5ecf3",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "POOL": {
   "fingerprint": {
@@ -27910,9 +27781,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -27934,8 +27803,8 @@
     "struct_major": null
    }
   },
-  "hash": "54279b8f85b28c1d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "78ca16d16fe53efd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "POR": {
   "fingerprint": {
@@ -28007,7 +27876,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -28033,8 +27902,8 @@
     "struct_major": null
    }
   },
-  "hash": "2e9f0a6f8fe31574",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "2d4df64b1fd08387",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PPG": {
   "fingerprint": {
@@ -28044,10 +27913,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28069,8 +27935,8 @@
     "struct_major": null
    }
   },
-  "hash": "32db0a4c01f1c24b",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d1621a4b4cb74143",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PPL": {
   "fingerprint": {
@@ -28142,11 +28008,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28168,8 +28036,8 @@
     "struct_major": null
    }
   },
-  "hash": "5b061c9c60e44f86",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "dc26e974db6b6b78",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PRI": {
   "fingerprint": {
@@ -28207,10 +28075,10 @@
  "PRMB": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -28234,8 +28102,8 @@
     "struct_major": null
    }
   },
-  "hash": "131ca844babf8dc7",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "5cf3b9e9ce9971ed",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PRU": {
   "fingerprint": {
@@ -28311,9 +28179,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28335,8 +28201,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PSKY": {
   "fingerprint": {
@@ -28379,10 +28245,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -28404,8 +28267,8 @@
     "struct_major": null
    }
   },
-  "hash": "92a5fd87b67dae70",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d78be429ba98f7ef",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PSN": {
   "fingerprint": {
@@ -28481,9 +28344,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28505,8 +28366,8 @@
     "struct_major": null
    }
   },
-  "hash": "39b3b4d95782a8be",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PTC": {
   "fingerprint": {
@@ -28580,11 +28441,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -28606,8 +28465,8 @@
     "struct_major": null
    }
   },
-  "hash": "c1c2c3f61e7221ec",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc6a23d747ba82dc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "PWR": {
   "fingerprint": {
@@ -28648,11 +28507,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28674,8 +28531,8 @@
     "struct_major": null
    }
   },
-  "hash": "c8948a4190f15600",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a3e17ae12d3fc340",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "Q": {
   "fingerprint": {
@@ -28849,8 +28706,12 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus",
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -28872,8 +28733,8 @@
     "struct_major": null
    }
   },
-  "hash": "5f86ebf682646fe6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "3e1bb23d16a75c55",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "R": {
   "fingerprint": {
@@ -28883,9 +28744,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -28907,8 +28766,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RACE": {
   "fingerprint": {
@@ -28984,10 +28843,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -29009,8 +28865,8 @@
     "struct_major": null
    }
   },
-  "hash": "9c82f7cf3478841d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c036cbfb0a3c3d3b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RBC": {
   "fingerprint": {
@@ -29119,7 +28975,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -29141,20 +28999,18 @@
     "struct_major": null
    }
   },
-  "hash": "608ed63ef6677550",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "277c518f26757273",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RCL": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -29176,8 +29032,8 @@
     "struct_major": null
    }
   },
-  "hash": "544e2dda9adcc0ef",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "869e7afb1bfac75b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RDDT": {
   "fingerprint": {
@@ -29220,9 +29076,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -29244,8 +29098,8 @@
     "struct_major": null
    }
   },
-  "hash": "1ff8fd37045062a8",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4b6a112993dbed00",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RDY": {
   "fingerprint": {
@@ -29287,9 +29141,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn",
+     "choch_dn_plus"
     ],
     "struct_major": "bear"
    },
@@ -29312,14 +29167,14 @@
     "struct_major": null
    }
   },
-  "hash": "ae090f48c0ef6707",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "b6f8b9d4b035d418",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "REGN": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -29345,8 +29200,8 @@
     "struct_major": null
    }
   },
-  "hash": "a94af5df1f11e4df",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "f74d4e046621f7e2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RELY": {
   "fingerprint": {
@@ -29420,12 +29275,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -29447,8 +29299,8 @@
     "struct_major": null
    }
   },
-  "hash": "328eedbe4706243f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a3e17ae12d3fc340",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RF": {
   "fingerprint": {
@@ -29585,13 +29437,13 @@
  "RHP": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
-    "struct": "bull",
+    "osc_lo": true,
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn"
     ],
     "struct_major": "bull"
    },
@@ -29614,8 +29466,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8e2142d65440bb6d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RIG": {
   "fingerprint": {
@@ -29922,7 +29774,9 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -29944,8 +29798,8 @@
     "struct_major": null
    }
   },
-  "hash": "75ef42753972e701",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "bbde0ed76b6a9182",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RMD": {
   "fingerprint": {
@@ -30083,7 +29937,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -30109,8 +29963,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "b86c10d77c79e42f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ROKU": {
   "fingerprint": {
@@ -30148,7 +30002,7 @@
  "ROL": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -30175,8 +30029,8 @@
     "struct_major": null
    }
   },
-  "hash": "0d2a5401cb5e0fc6",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "35f248d071e21f48",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ROP": {
   "fingerprint": {
@@ -30186,9 +30040,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -30210,8 +30062,8 @@
     "struct_major": null
    }
   },
-  "hash": "d9af3f25d4f32b74",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "69e6542f05419bc7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ROST": {
   "fingerprint": {
@@ -30254,10 +30106,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -30279,20 +30128,18 @@
     "struct_major": null
    }
   },
-  "hash": "000296462cd1476d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "29b2bb082e8b80d4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RPRX": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -30314,8 +30161,8 @@
     "struct_major": null
    }
   },
-  "hash": "bf9587f0574359ab",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RRC": {
   "fingerprint": {
@@ -30325,9 +30172,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -30349,8 +30194,8 @@
     "struct_major": null
    }
   },
-  "hash": "ab814e5d457e4082",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f90f2ba532a072e6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RRX": {
   "fingerprint": {
@@ -30360,9 +30205,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -30384,8 +30227,8 @@
     "struct_major": null
    }
   },
-  "hash": "83900e6cfe9af37c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a0badcc41fd4ad51",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RS": {
   "fingerprint": {
@@ -30489,14 +30332,12 @@
  "RUSHA": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
-    "osc": "bull",
+    "bands": "bear",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -30518,8 +30359,8 @@
     "struct_major": null
    }
   },
-  "hash": "1c47a1c691f7f8a1",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RUSHB": {
   "fingerprint": {
@@ -30595,7 +30436,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -30617,8 +30460,8 @@
     "struct_major": null
    }
   },
-  "hash": "4c163040a5eda8c8",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "45f3f8046bbb297f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "RY": {
   "fingerprint": {
@@ -30757,7 +30600,7 @@
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -30782,8 +30625,8 @@
     "struct_major": null
    }
   },
-  "hash": "93cd043305032a08",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "5b061c9c60e44f86",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SAIA": {
   "fingerprint": {
@@ -30793,10 +30636,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn",
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -30818,14 +30658,14 @@
     "struct_major": null
    }
   },
-  "hash": "a48daab663316282",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ab145718a2cc0f64",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SAIC": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -30851,14 +30691,14 @@
     "struct_major": null
    }
   },
-  "hash": "a94af5df1f11e4df",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "f74d4e046621f7e2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SAIL": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -30884,8 +30724,8 @@
     "struct_major": null
    }
   },
-  "hash": "657b209660bd438a",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "8ee905ca90bd2232",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SAN": {
   "fingerprint": {
@@ -30923,12 +30763,17 @@
  "SANM": {
   "fingerprint": {
    "daily": {
-    "bands": "bear",
+    "bands": "bull",
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
+    "struct": "bull",
+    "struct_events": [
+     "choch_up",
+     "choch_up_plus",
+     "sweep_hi",
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -30950,8 +30795,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-11-13T22:00:33+00:00"
+  "hash": "9c0cf68457da93fb",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SAP": {
   "fingerprint": {
@@ -31027,7 +30872,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -31049,8 +30896,8 @@
     "struct_major": null
    }
   },
-  "hash": "802490015a43e7db",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "de049512e2e13636",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SBRA": {
   "fingerprint": {
@@ -31125,8 +30972,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -31148,8 +30997,8 @@
     "struct_major": null
    }
   },
-  "hash": "50a054bd172b8977",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "870873d8d673d96e",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SCCO": {
   "fingerprint": {
@@ -31187,14 +31036,12 @@
  "SCHW": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
-    "osc": "bull",
+    "bands": "bear",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -31216,8 +31063,8 @@
     "struct_major": null
    }
   },
-  "hash": "9b4bd34be111577e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "343de714227c399e",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SCI": {
   "fingerprint": {
@@ -31260,9 +31107,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -31284,8 +31129,8 @@
     "struct_major": null
    }
   },
-  "hash": "8c67338faaf46c89",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "613b57dd5cffab6c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SF": {
   "fingerprint": {
@@ -31458,12 +31303,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -31485,8 +31327,8 @@
     "struct_major": null
    }
   },
-  "hash": "614359afc899c26e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "146ece7ba3e55abe",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SIGI": {
   "fingerprint": {
@@ -31496,10 +31338,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bull",
-    "struct_events": [
-     "sweep_lo",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -31521,8 +31360,8 @@
     "struct_major": null
    }
   },
-  "hash": "b2179106cccd2404",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "2e234ad14f71d5fc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SIRI": {
   "fingerprint": {
@@ -31531,8 +31370,10 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -31554,8 +31395,8 @@
     "struct_major": null
    }
   },
-  "hash": "edccf9275720882c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5e3b423e9572dd7f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SITM": {
   "fingerprint": {
@@ -31565,9 +31406,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -31589,8 +31428,8 @@
     "struct_major": null
    }
   },
-  "hash": "0711c1506fd13cdb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "f940b5b0e8c3f4e9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SJM": {
   "fingerprint": {
@@ -31599,8 +31438,11 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -31622,8 +31464,8 @@
     "struct_major": null
    }
   },
-  "hash": "18b8bdfc74aee5b7",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "0f482acc378dc51f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SKM": {
   "fingerprint": {
@@ -31662,13 +31504,11 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -31690,8 +31530,8 @@
     "struct_major": null
    }
   },
-  "hash": "8f471ffea1c0582a",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "afae3c3f84377eb7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SLAB": {
   "fingerprint": {
@@ -31896,11 +31736,12 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
-    "struct": "bear",
+    "struct": "bull",
     "struct_events": [
-     "tl_break_up"
+     "choch_up",
+     "choch_up_plus"
     ],
     "struct_major": "bear"
    },
@@ -31923,8 +31764,8 @@
     "struct_major": null
    }
   },
-  "hash": "bf16e8c4854f3582",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "626595b62e97d1b0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SN": {
   "fingerprint": {
@@ -32033,7 +31874,9 @@
     "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -32055,8 +31898,8 @@
     "struct_major": null
    }
   },
-  "hash": "91a986a9dc228f0f",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "90b2897eb8586ba9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SNN": {
   "fingerprint": {
@@ -32231,9 +32074,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -32255,8 +32096,8 @@
     "struct_major": null
    }
   },
-  "hash": "8cd0cad43bb0d2d0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "146ece7ba3e55abe",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SOBO": {
   "fingerprint": {
@@ -32393,15 +32234,12 @@
  "SPG": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -32423,8 +32261,8 @@
     "struct_major": null
    }
   },
-  "hash": "f733af1ac3775c10",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SPGI": {
   "fingerprint": {
@@ -32432,7 +32270,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -32456,15 +32294,15 @@
     "struct_major": null
    }
   },
-  "hash": "08c039bd0d0aa811",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "69e6542f05419bc7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SPHR": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
     "osc": "bull",
-    "osc_hi": true,
+    "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
@@ -32489,8 +32327,8 @@
     "struct_major": null
    }
   },
-  "hash": "f0d0bca35b90988e",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "af30141854441dcb",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SPOT": {
   "fingerprint": {
@@ -32500,9 +32338,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -32524,8 +32360,8 @@
     "struct_major": null
    }
   },
-  "hash": "544e2dda9adcc0ef",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "8ce1be78323afac0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SPXC": {
   "fingerprint": {
@@ -32629,7 +32465,7 @@
  "SRRK": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -32656,8 +32492,8 @@
     "struct_major": null
    }
   },
-  "hash": "4e052a60fa7b8586",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "17f5f1191d8c3a02",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SSB": {
   "fingerprint": {
@@ -32733,9 +32569,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -32757,8 +32591,8 @@
     "struct_major": null
    }
   },
-  "hash": "14d3741b3024494f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "d7e3dbd5a7d57490",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ST": {
   "fingerprint": {
@@ -32829,7 +32663,7 @@
  "STE": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -32856,8 +32690,8 @@
     "struct_major": null
    }
   },
-  "hash": "05941f71cab3d102",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "75076bc05909c0cf",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "STLA": {
   "fingerprint": {
@@ -32933,7 +32767,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -32955,8 +32791,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-04T21:33:11+00:00"
+  "hash": "1e51207028d95837",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "STN": {
   "fingerprint": {
@@ -32966,9 +32802,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -32990,8 +32824,8 @@
     "struct_major": null
    }
   },
-  "hash": "aa3a51da6a6baa39",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e6a875dea34c0016",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "STRL": {
   "fingerprint": {
@@ -33129,11 +32963,13 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -33155,8 +32991,8 @@
     "struct_major": null
    }
   },
-  "hash": "e5012a787002a68b",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "69046c7dc25cf855",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "SUI": {
   "fingerprint": {
@@ -33782,7 +33618,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -33808,8 +33644,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-04T21:33:11+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TEL": {
   "fingerprint": {
@@ -33852,7 +33688,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -33874,8 +33712,8 @@
     "struct_major": null
    }
   },
-  "hash": "7842fec45c7bfe1e",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "de6be26554b95c23",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TER": {
   "fingerprint": {
@@ -34078,7 +33916,7 @@
  "TGT": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -34105,13 +33943,13 @@
     "struct_major": null
    }
   },
-  "hash": "afae3c3f84377eb7",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "18b8bdfc74aee5b7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TGTX": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -34138,8 +33976,8 @@
     "struct_major": null
    }
   },
-  "hash": "6e4547d2114bcdbd",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "2e234ad14f71d5fc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "THC": {
   "fingerprint": {
@@ -34344,7 +34182,7 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -34369,8 +34207,8 @@
     "struct_major": null
    }
   },
-  "hash": "6dfa71b719a498c8",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "6149d3761af0bca4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TLN": {
   "fingerprint": {
@@ -34412,39 +34250,6 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
-    "struct_major": "bull"
-   },
-   "monthly": {
-    "bands": "bull",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   },
-   "weekly": {
-    "bands": "bull",
-    "osc": "bull",
-    "osc_hi": false,
-    "osc_lo": false,
-    "struct": null,
-    "struct_events": [],
-    "struct_major": null
-   }
-  },
-  "hash": "679043e6c6c203db",
-  "updated_at": "2026-12-16T08:08:28+00:00"
- },
- "TMO": {
-  "fingerprint": {
-   "daily": {
-    "bands": "bear",
-    "osc": "bear",
-    "osc_hi": false,
-    "osc_lo": true,
     "struct": "bear",
     "struct_events": [
      "choch_dn"
@@ -34453,6 +34258,39 @@
    },
    "monthly": {
     "bands": "bull",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   },
+   "weekly": {
+    "bands": "bull",
+    "osc": "bull",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": null,
+    "struct_events": [],
+    "struct_major": null
+   }
+  },
+  "hash": "48adc8665871554c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
+ },
+ "TMO": {
+  "fingerprint": {
+   "daily": {
+    "bands": "bear",
+    "osc": "bear",
+    "osc_hi": false,
+    "osc_lo": false,
+    "struct": "bear",
+    "struct_events": [],
+    "struct_major": "bull"
+   },
+   "monthly": {
+    "bands": "bull",
     "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
@@ -34470,8 +34308,8 @@
     "struct_major": null
    }
   },
-  "hash": "8e2142d65440bb6d",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4c163040a5eda8c8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TMUS": {
   "fingerprint": {
@@ -34514,8 +34352,11 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
-    "struct_major": "bull"
+    "struct_events": [
+     "maj_choch_dn",
+     "maj_choch_dn_plus"
+    ],
+    "struct_major": "bear"
    },
    "monthly": {
     "bands": "bull",
@@ -34536,8 +34377,8 @@
     "struct_major": null
    }
   },
-  "hash": "5e4278354bc2772b",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "fbd176d149287f6f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TOST": {
   "fingerprint": {
@@ -34547,10 +34388,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -34572,8 +34410,8 @@
     "struct_major": null
    }
   },
-  "hash": "a6ddda5535b8b730",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "9a5ca2b79b5b5274",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TPG": {
   "fingerprint": {
@@ -34647,12 +34485,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -34674,8 +34509,8 @@
     "struct_major": null
    }
   },
-  "hash": "b6f8b9d4b035d418",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "cc6a23d747ba82dc",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TREX": {
   "fingerprint": {
@@ -34683,12 +34518,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -34710,14 +34542,14 @@
     "struct_major": null
    }
   },
-  "hash": "328eedbe4706243f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a3e17ae12d3fc340",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TRGP": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -34743,8 +34575,8 @@
     "struct_major": null
    }
   },
-  "hash": "ed32690f69a8ae91",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "41d26a012a5bf0e1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TRI": {
   "fingerprint": {
@@ -34754,11 +34586,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -34780,14 +34608,14 @@
     "struct_major": null
    }
   },
-  "hash": "621ec97c76e573a4",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "19a7b85db25fb249",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TRMB": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -34813,8 +34641,8 @@
     "struct_major": null
    }
   },
-  "hash": "085c164c5549c9ed",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "802490015a43e7db",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TRNO": {
   "fingerprint": {
@@ -35053,7 +34881,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bull",
     "struct_events": [],
     "struct_major": "bear"
@@ -35077,8 +34905,8 @@
     "struct_major": null
    }
   },
-  "hash": "6a2067b2ad124f83",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "62956a3fabe90779",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TSM": {
   "fingerprint": {
@@ -35088,9 +34916,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35112,8 +34938,8 @@
     "struct_major": null
    }
   },
-  "hash": "2c5034381df4d481",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ba2436df34ac88a9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TSN": {
   "fingerprint": {
@@ -35189,7 +35015,9 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35211,8 +35039,8 @@
     "struct_major": null
    }
   },
-  "hash": "3df2712392bd6f3d",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "2ebc27d578b3eb15",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TTC": {
   "fingerprint": {
@@ -35220,9 +35048,11 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -35244,8 +35074,8 @@
     "struct_major": null
    }
   },
-  "hash": "4c163040a5eda8c8",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "4d7547b23de32f3f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TTD": {
   "fingerprint": {
@@ -35255,9 +35085,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35279,8 +35107,8 @@
     "struct_major": null
    }
   },
-  "hash": "481480ccc525bdaa",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "62bb5cd19ecf84f2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TTE": {
   "fingerprint": {
@@ -35321,7 +35149,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -35345,8 +35173,8 @@
     "struct_major": null
    }
   },
-  "hash": "19a7b85db25fb249",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "5cf3b9e9ce9971ed",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TTMI": {
   "fingerprint": {
@@ -35455,9 +35283,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "choch_up"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -35479,8 +35305,8 @@
     "struct_major": null
    }
   },
-  "hash": "8ce96bb57d36130b",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "fe768f1ead506ea0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TW": {
   "fingerprint": {
@@ -35552,7 +35378,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -35578,8 +35404,8 @@
     "struct_major": null
    }
   },
-  "hash": "6608e8934bc4fa38",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e5012a787002a68b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TXN": {
   "fingerprint": {
@@ -35650,7 +35476,7 @@
  "TXRH": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -35677,8 +35503,8 @@
     "struct_major": null
    }
   },
-  "hash": "8ce1be78323afac0",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "869e7afb1bfac75b",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TXT": {
   "fingerprint": {
@@ -35686,13 +35512,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "choch_dn_plus",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35714,20 +35536,18 @@
     "struct_major": null
    }
   },
-  "hash": "80575bf87e3e2736",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "70ead526af443811",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "TYL": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35749,8 +35569,8 @@
     "struct_major": null
    }
   },
-  "hash": "c7a70cfd4ede8ed6",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "78ca16d16fe53efd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "U": {
   "fingerprint": {
@@ -35760,9 +35580,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -35784,8 +35602,8 @@
     "struct_major": null
    }
   },
-  "hash": "482f0092c8683a2f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "5fd0b8a85ada024a",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UAL": {
   "fingerprint": {
@@ -35859,7 +35677,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -35883,8 +35701,8 @@
     "struct_major": null
    }
   },
-  "hash": "b86c10d77c79e42f",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "a872887a256c8c0c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UBSI": {
   "fingerprint": {
@@ -35923,7 +35741,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bear",
+    "osc": "bull",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -35949,8 +35767,8 @@
     "struct_major": null
    }
   },
-  "hash": "2e9f0a6f8fe31574",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "2d4df64b1fd08387",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UGI": {
   "fingerprint": {
@@ -35960,10 +35778,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn",
-     "maj_choch_dn_plus"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -35985,8 +35800,8 @@
     "struct_major": null
    }
   },
-  "hash": "a8e1d5dcfc38caf2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "a578560f979241a7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UHAL": {
   "fingerprint": {
@@ -35996,10 +35811,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "bos_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -36021,8 +35833,8 @@
     "struct_major": null
    }
   },
-  "hash": "fc8dc00cee0ffca5",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "79b03f970b3589ee",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UHS": {
   "fingerprint": {
@@ -36032,7 +35844,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_up"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36054,8 +35868,8 @@
     "struct_major": null
    }
   },
-  "hash": "ecd501dcfad96d24",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "bc82a88eaf06ddf8",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UI": {
   "fingerprint": {
@@ -36131,9 +35945,7 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36155,8 +35967,8 @@
     "struct_major": null
    }
   },
-  "hash": "870873d8d673d96e",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "580ef0fb2a3321c4",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UMBF": {
   "fingerprint": {
@@ -36296,7 +36108,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -36320,8 +36132,8 @@
     "struct_major": null
    }
   },
-  "hash": "01cd4d69e018a178",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "bb64e2d4a2cb7a14",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UPS": {
   "fingerprint": {
@@ -36362,7 +36174,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -36386,8 +36198,8 @@
     "struct_major": null
    }
   },
-  "hash": "56679b415eb501c5",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "0e53001bf1ba203c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "URI": {
   "fingerprint": {
@@ -36430,7 +36242,9 @@
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "sweep_lo"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36452,8 +36266,8 @@
     "struct_major": null
    }
   },
-  "hash": "cd103fea98f446c0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "c1c881936b4ff133",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "USFD": {
   "fingerprint": {
@@ -36463,9 +36277,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -36487,8 +36299,8 @@
     "struct_major": null
    }
   },
-  "hash": "dc26e974db6b6b78",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "afae3c3f84377eb7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "UTHR": {
   "fingerprint": {
@@ -36597,10 +36409,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -36622,8 +36431,8 @@
     "struct_major": null
    }
   },
-  "hash": "9f5a5c19f242994a",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VEEV": {
   "fingerprint": {
@@ -36699,9 +36508,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "tl_break_up"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36723,8 +36530,8 @@
     "struct_major": null
    }
   },
-  "hash": "96f70c9a012189cd",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "1b32a52e344c3f2d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VG": {
   "fingerprint": {
@@ -36732,11 +36539,9 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": false,
+    "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "maj_bos_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36758,15 +36563,15 @@
     "struct_major": null
    }
   },
-  "hash": "9a1ac388ecffca61",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e0f800ec1166afd0",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VIAV": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
@@ -36791,8 +36596,8 @@
     "struct_major": null
    }
   },
-  "hash": "f940b5b0e8c3f4e9",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "897e75911e530684",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VICI": {
   "fingerprint": {
@@ -36901,10 +36706,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -36926,8 +36728,8 @@
     "struct_major": null
    }
   },
-  "hash": "d6d94ea8d6c02e2f",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "613b57dd5cffab6c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VKTX": {
   "fingerprint": {
@@ -36998,7 +36800,7 @@
  "VLTO": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
@@ -37025,8 +36827,8 @@
     "struct_major": null
    }
   },
-  "hash": "3473618ba07ab38e",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "5180dc876944c1c2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VLY": {
   "fingerprint": {
@@ -37064,7 +36866,7 @@
  "VMC": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
@@ -37091,8 +36893,8 @@
     "struct_major": null
    }
   },
-  "hash": "927919cac968986d",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "62956a3fabe90779",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VMI": {
   "fingerprint": {
@@ -37163,14 +36965,12 @@
  "VNT": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -37192,8 +36992,8 @@
     "struct_major": null
    }
   },
-  "hash": "75f8e11cbc58f829",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "69e6542f05419bc7",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VOYA": {
   "fingerprint": {
@@ -37232,7 +37032,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -37258,8 +37058,8 @@
     "struct_major": null
    }
   },
-  "hash": "7c5669ec19dcd700",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "4fa3603e7b324d45",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "VRSN": {
   "fingerprint": {
@@ -37531,7 +37331,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -37555,8 +37355,8 @@
     "struct_major": null
    }
   },
-  "hash": "bb64e2d4a2cb7a14",
-  "updated_at": "2026-12-15T11:21:42+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WAB": {
   "fingerprint": {
@@ -37827,10 +37627,14 @@
    "daily": {
     "bands": "bear",
     "osc": "bull",
-    "osc_hi": false,
+    "osc_hi": true,
     "osc_lo": false,
-    "struct": "bear",
-    "struct_events": [],
+    "struct": "bull",
+    "struct_events": [
+     "choch_up",
+     "choch_up_plus",
+     "tl_break_up"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -37852,8 +37656,8 @@
     "struct_major": null
    }
   },
-  "hash": "ae7ce894ffd2bf05",
-  "updated_at": "2026-12-10T21:51:05+00:00"
+  "hash": "bc45f5b699276fcd",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WEC": {
   "fingerprint": {
@@ -37929,9 +37733,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "maj_choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -37953,8 +37755,8 @@
     "struct_major": null
    }
   },
-  "hash": "8c67338faaf46c89",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "613b57dd5cffab6c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WFC": {
   "fingerprint": {
@@ -38096,8 +37898,10 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
-    "struct_major": "bull"
+    "struct_events": [
+     "maj_choch_dn"
+    ],
+    "struct_major": "bear"
    },
    "monthly": {
     "bands": "bear",
@@ -38118,18 +37922,21 @@
     "struct_major": null
    }
   },
-  "hash": "17be6eea922f0e84",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "09ccd67470c46483",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WM": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": true,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "choch_dn_plus"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -38151,8 +37958,8 @@
     "struct_major": null
    }
   },
-  "hash": "9f4f7489fc3871b0",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "970b399d26dc923c",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WMB": {
   "fingerprint": {
@@ -38224,7 +38031,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
@@ -38250,8 +38057,8 @@
     "struct_major": null
    }
   },
-  "hash": "b503245cbb352508",
-  "updated_at": "2026-12-07T21:33:44+00:00"
+  "hash": "37bd82caefb9e1b2",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WMT": {
   "fingerprint": {
@@ -38426,7 +38233,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -38448,8 +38257,8 @@
     "struct_major": null
    }
   },
-  "hash": "085c164c5549c9ed",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "e3f9de5c5a754b14",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WST": {
   "fingerprint": {
@@ -38457,7 +38266,7 @@
     "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
-    "osc_lo": true,
+    "osc_lo": false,
     "struct": "bear",
     "struct_events": [],
     "struct_major": "bull"
@@ -38481,8 +38290,8 @@
     "struct_major": null
    }
   },
-  "hash": "bb64e2d4a2cb7a14",
-  "updated_at": "2026-12-14T05:34:22+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WTFC": {
   "fingerprint": {
@@ -38525,7 +38334,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -38547,8 +38358,8 @@
     "struct_major": null
    }
   },
-  "hash": "f74d4e046621f7e2",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "38625fb180046498",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WTS": {
   "fingerprint": {
@@ -38558,10 +38369,7 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn",
-     "tl_break_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bull"
    },
    "monthly": {
@@ -38583,8 +38391,8 @@
     "struct_major": null
    }
   },
-  "hash": "9f5a5c19f242994a",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "01cd4d69e018a178",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WTW": {
   "fingerprint": {
@@ -38655,13 +38463,14 @@
  "WY": {
   "fingerprint": {
    "daily": {
-    "bands": "bull",
+    "bands": "bear",
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
+    "struct": "bear",
     "struct_events": [
-     "tl_break_dn"
+     "choch_dn",
+     "choch_dn_plus"
     ],
     "struct_major": "bear"
    },
@@ -38684,8 +38493,8 @@
     "struct_major": null
    }
   },
-  "hash": "b5a93203195bff3b",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "2121ba68757dca3d",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "WYNN": {
   "fingerprint": {
@@ -38694,8 +38503,11 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -38717,8 +38529,8 @@
     "struct_major": null
    }
   },
-  "hash": "2b49f43361de204c",
-  "updated_at": "2026-12-08T21:47:03+00:00"
+  "hash": "97d08158e605f3e1",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "XEL": {
   "fingerprint": {
@@ -38823,7 +38635,7 @@
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -38849,20 +38661,18 @@
     "struct_major": null
    }
   },
-  "hash": "af30141854441dcb",
-  "updated_at": "2026-12-11T21:51:35+00:00"
+  "hash": "a1f7cc57dec2ec85",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "XYL": {
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [
-     "choch_dn"
-    ],
+    "struct_events": [],
     "struct_major": "bear"
    },
    "monthly": {
@@ -38884,8 +38694,8 @@
     "struct_major": null
    }
   },
-  "hash": "eecc1aa2a3395ffb",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "ab145718a2cc0f64",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "XYZ": {
   "fingerprint": {
@@ -39027,7 +38837,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
-    "struct_events": [],
+    "struct_events": [
+     "tl_break_dn"
+    ],
     "struct_major": "bull"
    },
    "monthly": {
@@ -39049,8 +38861,8 @@
     "struct_major": null
    }
   },
-  "hash": "f74d4e046621f7e2",
-  "updated_at": "2026-12-04T23:02:57+00:00"
+  "hash": "38625fb180046498",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "Z": {
   "fingerprint": {
@@ -39059,8 +38871,11 @@
     "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
-    "struct": "bull",
-    "struct_events": [],
+    "struct": "bear",
+    "struct_events": [
+     "choch_dn",
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -39082,8 +38897,8 @@
     "struct_major": null
    }
   },
-  "hash": "75bd5d1ecd59c53c",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "bf4a2db66217d932",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ZBH": {
   "fingerprint": {
@@ -39188,11 +39003,15 @@
   "fingerprint": {
    "daily": {
     "bands": "bear",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn",
+     "sweep_lo",
+     "tl_break_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -39214,8 +39033,8 @@
     "struct_major": null
    }
   },
-  "hash": "802490015a43e7db",
-  "updated_at": "2026-12-09T21:51:45+00:00"
+  "hash": "004a41aa89e862d9",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ZION": {
   "fingerprint": {
@@ -39324,7 +39143,9 @@
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bear",
-    "struct_events": [],
+    "struct_events": [
+     "bos_dn"
+    ],
     "struct_major": "bear"
    },
    "monthly": {
@@ -39346,14 +39167,14 @@
     "struct_major": null
    }
   },
-  "hash": "a297482cf192218a",
-  "updated_at": "2026-12-16T08:08:28+00:00"
+  "hash": "25268953085bbaf6",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  },
  "ZWS": {
   "fingerprint": {
    "daily": {
     "bands": "bull",
-    "osc": "bull",
+    "osc": "bear",
     "osc_hi": false,
     "osc_lo": false,
     "struct": "bull",
@@ -39379,7 +39200,7 @@
     "struct_major": null
    }
   },
-  "hash": "0c8417ba1974d36f",
-  "updated_at": "2026-12-07T06:31:46+00:00"
+  "hash": "f3b4f4dca43f423f",
+  "updated_at": "2026-12-16T21:33:00+00:00"
  }
 }
